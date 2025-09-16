@@ -4,7 +4,13 @@ decommentのメンテナンスする人が dbflute-runtime や dbflute-engine �
 
 jfluteはフルメンテのフローをやっているが、introコミッターが一部で良い。なのでその一部をできるように。
 
-# 基本の構成
+# 基本構成を事前に構築
+
+## Java8が入ってること
+
+OpenJDKのJava8が良いと思う。(jfluteがそうなので)
+
+## デプロイ用のテストプロジェクト
 
 以下のようなディレクトリ構成になるように git clone すること。
 (相対ディレクトリでコピーなどをするので、正確に)
@@ -22,6 +28,7 @@ jfluteはフルメンテのフローをやっているが、introコミッター
 https://github.com/dbflute/dbflute-core
 https://github.com/dbflute-test/dbflute-test-active-dockside
 https://github.com/dbflute-test/dbflute-test-active-hangar
+
 
 # DBFlute Runtime を修正した時の手順
 
