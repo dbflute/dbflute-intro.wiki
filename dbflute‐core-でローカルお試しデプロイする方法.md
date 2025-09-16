@@ -4,6 +4,7 @@ decommentのメンテナンスする人が dbflute-runtime や dbflute-engine �
 
 jfluteはフルメンテのフローをやっているが、introコミッターが一部で良い。なのでその一部をできるように。
 
+
 # 基本構成を事前に構築
 
 ## Java8が入ってること
@@ -30,9 +31,11 @@ https://github.com/dbflute-test/dbflute-test-active-dockside
 https://github.com/dbflute-test/dbflute-test-active-hangar
 
 
+
 # DBFlute Runtime を修正した時の手順
 
 (Runtime と Engine を両方修正しているケースもこちらでOK)
+
 
 ## 1. dbflute-runtime/pom.xml にて、バージョンを x.x.x-trial-SNAPSHOT にする。
 ```
@@ -40,6 +43,7 @@ https://github.com/dbflute-test/dbflute-test-active-hangar
 　↓
 <version>1.3.0-trial-SNAPSHOT</version>
 ```
+
 
 ## 2. dbflute-engine/build.xml にて、EngineとRuntimeのbuildバージョンに -trial-SNAPSHOT を付ける。
 ```
@@ -55,12 +59,14 @@ https://github.com/dbflute-test/dbflute-test-active-hangar
 ```
 注: 両方とも、"buildバージョン" の方に付与すること。
 
+
 ## 3. dbflute-engine/deploy-script/runtime-local-trial-deploy.sh を実行する。
 ```
 ...$ cd (略)/deploy-script
 ...$ sh runtime-local-trial-deploy.sh 
 ```
 注: shファイルの場所にcdして実行すること。そこからの相対パスを前提としている。
+
 
 ## 4. dbflute-engine/small-dist-deploy.sh を実行する。
 ```
@@ -69,10 +75,14 @@ https://github.com/dbflute-test/dbflute-test-active-hangar
 ```
 
 すると、DBFlute Engineがビルドされ、dockside/hangarプロジェクトに新しいDBFlute Engineが反映され...
+
 かつ、それぞれ自動生成処理 (regenerate) まで実行される。
+
 
 ## 5. あとはお試し
 dockside と hangar で、ローカルで修正した DBFlute Runtime が反映されてるのであれこれやる。
+
+
 
 # DBFlute Engine を修正した時の手順
 
@@ -93,10 +103,23 @@ dockside と hangar で、ローカルで修正した DBFlute Runtime が反映�
 ```
 
 すると、DBFlute Engineがビルドされ、dockside/hangarプロジェクトに新しいDBFlute Engineが反映され...
+
 かつ、それぞれ自動生成処理 (regenerate) まで実行される。
 
 ## 3. あとはお試し
 dockside と hangar で、ローカルで修正した DBFlute Engine が反映されてるのであれこれやる。
+
+
+
+# 後片付け
+
+試しが終わったら、一時的に修正した設定ファイルやgit修正ファイルになっているjarファイルをrevert。
+
+自分の修正をrevertしないように注意。自分の修正はもろもろコミットしてgit的に綺麗にしてからやった方がいいかな。
+
+そうすれば、とにかくgit修正ファイルになってるものは全部revertしていいという感じになるので。
+
+
 
 # 補足
 
