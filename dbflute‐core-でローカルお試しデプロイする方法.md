@@ -68,7 +68,7 @@ https://github.com/dbflute-test/dbflute-test-active-hangar
 注: shファイルの場所にcdして実行すること。そこからの相対パスを前提としている。
 
 
-## 4. dbflute-engine/quick-dist-deploy.sh を実行する。
+## 4. dbflute-engine/deploy-script/quick-dist-deploy.sh を実行する。
 ```
 ...$ cd (略)/deploy-script
 ...$ sh quick-dist-deploy.sh
