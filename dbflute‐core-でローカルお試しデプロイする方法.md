@@ -96,7 +96,7 @@ dockside と hangar で、ローカルで修正した DBFlute Runtime が反映�
 ```
 注: "buildバージョン" の方に付与すること。
 
-## 2. dbflute-engine/small-dist-deploy.sh を実行する。
+## 2. dbflute-engine/deploy-script/quick-dist-deploy.sh を実行する。
 ```
 ...$ cd (略)/deploy-script
 ...$ sh quick-dist-deploy.sh
