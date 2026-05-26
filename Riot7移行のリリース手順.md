@@ -86,8 +86,9 @@ git show --no-patch --decorate dbflute-intro-0.7.0
 3. `develop` 上で `riot3-final` タグを打つ
 4. releaseフロー更新PRを `develop` にマージする
 5. Riot3資産削除PRを `develop` にマージする
-6. `develop` でわいわい動作確認する
+6. `develop` でわいわい動作確認する（８割型動作確認）
 7. version bump PRを `develop` にマージする
+7.5. 最終確認しよう！わいわい動作（残り1-2割）
 8. `develop` を `master` にマージする
 9. `master` 上で `dbflute-intro-x.y.z` タグを打つ
 10. GitHub Release を公開する
