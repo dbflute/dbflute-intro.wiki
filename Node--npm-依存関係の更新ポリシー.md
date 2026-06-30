@@ -1,7 +1,7 @@
 ## Node
 
 * Node は LTS を基準にする
-* 現時点では Node 20 LTS を標準にする
+* 現時点 (2026/06/30) では Node 20 LTS を標準にする
 * Node major はむやみに最新へ追随しない
 * 以下の場合に Node major update を検討する
 
